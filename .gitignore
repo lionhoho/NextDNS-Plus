@@ -1,0 +1,13 @@
+# Mac 系统文件
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# 常见的日志和临时文件
+*.log
+tmp/
+temp/
+
+# 如果有敏感配置（比如 NextDNS 的 API Key 或令牌）
+config.json  # 假设你的配置文件叫这个，根据实际情况修改
+.env

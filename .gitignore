@@ -7,6 +7,8 @@
 *.log
 tmp/
 temp/
+.next/
+node_modules/
 
 # 如果有敏感配置（比如 NextDNS 的 API Key 或令牌）
 config.json  # 假设你的配置文件叫这个，根据实际情况修改
